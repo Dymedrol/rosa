@@ -19,6 +19,21 @@
     "552ce905-cb0f-4745-bc21-4022a0b6a86c": {
       "type": "rosa-jumbo-slider",
       "blocks": {
+        "slide_hcrGXJ": {
+          "type": "slide",
+          "settings": {
+            "alignment": "center",
+            "text_color": "#ffffff",
+            "image_banner_title_text": "TOURBILLON D'AMOUR",
+            "is_title_big": false,
+            "image_banner_subtitle_text": "Des <strong>bijoux éthiques</strong> et joyeux, créés en <strong>or recyclé 18 carats,</strong> avec des <strong>pierres fines traçables</strong> et des <strong>diamants réutilisés.</strong>",
+            "is_text_big": false,
+            "image_banner_link_text": "Collection Tourbillon&nbsp;",
+            "image_banner_link_url": "shopify://collections/tourbillon",
+            "banner_image": "shopify://shop_images/Capture_d_ecran_2026-11-30_a_10.37.55.png",
+            "banner_image_mobile": "shopify://shop_images/Capture_d_ecran_2026-11-30_a_11.11.29.png"
+          }
+        },
         "slide_E4WEdz": {
           "type": "slide",
           "settings": {
@@ -203,6 +218,7 @@
         }
       },
       "block_order": [
+        "slide_hcrGXJ",
         "slide_E4WEdz",
         "slide_EghGXc",
         "slide_afciit",
