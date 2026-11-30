@@ -228,23 +228,6 @@
         "autoplayTimeout": 10
       }
     },
-    "image_banner": {
-      "type": "image-banner",
-      "disabled": true,
-      "settings": {
-        "tag": "div",
-        "is_full_screen": true,
-        "alignment": "left",
-        "text_color": "#000000",
-        "image_banner_title_text": "",
-        "is_title_big": false,
-        "image_banner_subtitle_text": "",
-        "is_text_big": false,
-        "image_banner_link_text": "DÉCOUVRIR NOS PRODUITS",
-        "image_banner_link_url": "shopify://collections/all",
-        "banner_image": "shopify://shop_images/ROSA_MAITEA36876-2.jpg"
-      }
-    },
     "7556615b-ec09-4647-80d0-eb3a4b55c8a9": {
       "type": "collection-slider",
       "custom_css": [
@@ -327,6 +310,22 @@
         "link-text": "DÉCOUVRIR",
         "padding_top": 45,
         "padding_bottom": 45
+      }
+    },
+    "image_banner": {
+      "type": "image-banner",
+      "settings": {
+        "tag": "div",
+        "is_full_screen": true,
+        "alignment": "left",
+        "text_color": "#000000",
+        "image_banner_title_text": "",
+        "is_title_big": false,
+        "image_banner_subtitle_text": "",
+        "is_text_big": false,
+        "image_banner_link_text": "DÉCOUVRIR NOS PRODUITS",
+        "image_banner_link_url": "shopify://collections/all",
+        "banner_image": "shopify://shop_images/ROSA_MAITEA36876-2.jpg"
       }
     },
     "collection_slider_DNemkn": {
@@ -732,13 +731,13 @@
   "order": [
     "7a3bc92f-6423-460d-a7b4-238e81713e03",
     "552ce905-cb0f-4745-bc21-4022a0b6a86c",
-    "image_banner",
     "7556615b-ec09-4647-80d0-eb3a4b55c8a9",
     "collection_slider_with_pic_LmjaAT",
     "collection_slider_with_pic_4xQc6U",
     "collection_slider_with_pic_EKy6Hi",
     "collection_slider_kDbFH8",
     "collection_slider_qNA7BU",
+    "image_banner",
     "collection_slider_DNemkn",
     "collection_slider_eriU9m",
     "2c663638-02bd-4aa4-a99b-760dc268b2d9",
