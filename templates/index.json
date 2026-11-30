@@ -288,19 +288,6 @@
         "padding_bottom": 45
       }
     },
-    "collection_slider_qNA7BU": {
-      "type": "collection-slider",
-      "name": "collection slider",
-      "settings": {
-        "tag": "div",
-        "title1": "JOAILLERIE ÉTHIQUE",
-        "title2": "LES BIJOUX ROSA MAÏTEA",
-        "collection": "les-cadeaux-de-noel",
-        "link-text": "DÉCOUVRIR",
-        "padding_top": 45,
-        "padding_bottom": 45
-      }
-    },
     "7556615b-ec09-4647-80d0-eb3a4b55c8a9": {
       "type": "collection-slider",
       "custom_css": [
@@ -314,6 +301,19 @@
         "link-text": "DÉCOUVRIR",
         "padding_top": 85,
         "padding_bottom": 85
+      }
+    },
+    "collection_slider_qNA7BU": {
+      "type": "collection-slider",
+      "name": "collection slider",
+      "settings": {
+        "tag": "div",
+        "title1": "JOAILLERIE ÉTHIQUE",
+        "title2": "LES BIJOUX ROSA MAÏTEA",
+        "collection": "les-cadeaux-de-noel",
+        "link-text": "DÉCOUVRIR",
+        "padding_top": 45,
+        "padding_bottom": 45
       }
     },
     "collection_slider_DNemkn": {
@@ -733,14 +733,14 @@
     "7a3bc92f-6423-460d-a7b4-238e81713e03",
     "552ce905-cb0f-4745-bc21-4022a0b6a86c",
     "image_banner",
+    "7556615b-ec09-4647-80d0-eb3a4b55c8a9",
     "collection_slider_with_pic_LmjaAT",
     "collection_slider_with_pic_4xQc6U",
     "collection_slider_with_pic_EKy6Hi",
+    "collection_slider_kDbFH8",
     "collection_slider_qNA7BU",
-    "7556615b-ec09-4647-80d0-eb3a4b55c8a9",
     "collection_slider_DNemkn",
     "collection_slider_eriU9m",
-    "collection_slider_kDbFH8",
     "2c663638-02bd-4aa4-a99b-760dc268b2d9",
     "image_banner_tEzxby",
     "image_banner_qQM3jR",
