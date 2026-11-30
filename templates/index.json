@@ -245,6 +245,21 @@
         "banner_image": "shopify://shop_images/ROSA_MAITEA36876-2.jpg"
       }
     },
+    "7556615b-ec09-4647-80d0-eb3a4b55c8a9": {
+      "type": "collection-slider",
+      "custom_css": [
+        "@media screen and (max-width: 480px) {.section-template--19626079813962__7556615b-ec09-4647-80d0-eb3a4b55c8a9-padding {padding-bottom: 0px !important; }}"
+      ],
+      "settings": {
+        "tag": "div",
+        "title1": "NOS CRÉATIONS ÉTHIQUES ET DURABLES",
+        "title2": "NOS BIJOUX POUR TOUS LES JOURS",
+        "collection": "des-bijoux-a-porter-tous-les-jours",
+        "link-text": "DÉCOUVRIR",
+        "padding_top": 85,
+        "padding_bottom": 85
+      }
+    },
     "collection_slider_with_pic_LmjaAT": {
       "type": "collection-slider-with-pic",
       "name": "slider with side picture",
@@ -277,7 +292,7 @@
     "collection_slider_with_pic_EKy6Hi": {
       "type": "collection-slider-with-pic",
       "settings": {
-        "is_reverse": true,
+        "is_reverse": false,
         "slider_2_image": "shopify://shop_images/ROSA_MAITEA_MODEL12585.jpg",
         "text1": "JOAILLERIE éthique",
         "text2": "BAGUE MARIAGE TOI & MOI",
@@ -288,19 +303,17 @@
         "padding_bottom": 45
       }
     },
-    "7556615b-ec09-4647-80d0-eb3a4b55c8a9": {
+    "collection_slider_kDbFH8": {
       "type": "collection-slider",
-      "custom_css": [
-        "@media screen and (max-width: 480px) {.section-template--19626079813962__7556615b-ec09-4647-80d0-eb3a4b55c8a9-padding {padding-bottom: 0px !important; }}"
-      ],
+      "name": "collection slider",
       "settings": {
         "tag": "div",
-        "title1": "NOS CRÉATIONS ÉTHIQUES ET DURABLES",
-        "title2": "NOS BIJOUX POUR TOUS LES JOURS",
-        "collection": "des-bijoux-a-porter-tous-les-jours",
+        "title1": "",
+        "title2": "NOS BAGUES ÉTIQUES",
+        "collection": "bagues",
         "link-text": "DÉCOUVRIR",
-        "padding_top": 85,
-        "padding_bottom": 85
+        "padding_top": 45,
+        "padding_bottom": 45
       }
     },
     "collection_slider_qNA7BU": {
@@ -337,19 +350,6 @@
         "title1": "",
         "title2": "TOUTES NOS BOUCLES D'OREILLE",
         "collection": "boucles-doreilles",
-        "link-text": "DÉCOUVRIR",
-        "padding_top": 45,
-        "padding_bottom": 45
-      }
-    },
-    "collection_slider_kDbFH8": {
-      "type": "collection-slider",
-      "name": "collection slider",
-      "settings": {
-        "tag": "div",
-        "title1": "",
-        "title2": "NOS BAGUES ÉTIQUES",
-        "collection": "bagues",
         "link-text": "DÉCOUVRIR",
         "padding_top": 45,
         "padding_bottom": 45
